@@ -25,6 +25,16 @@
       <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
       <link rel="alternate" hreflang="{{ other_lang }}" href="{{ translation_url | absolute_url }}">
     {% endif %}
+    <script>
+      // Apply the saved or system theme before first paint; personal.js handles toggling.
+      try {
+        const saved = localStorage.getItem('ik-theme');
+        const dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (_) {
+        /* Storage is optional. */
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/ik-mark.svg' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/scholar-icons.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">

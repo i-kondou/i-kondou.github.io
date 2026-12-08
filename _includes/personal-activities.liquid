@@ -37,7 +37,12 @@
           </div>
           <article aria-labelledby="{{ item.id }}-title">
             <h3 id="{{ item.id }}-title">{{ item[title_field] }}</h3>
-            <p>{{ item[description_field] }}</p>
+            {% assign description = item[description_field] %}
+            {% if page.lang != 'en' %}
+              {% comment %}YAML folding joins lines with a space; Japanese text should not have one.{% endcomment %}
+              {% assign description = description | replace: '。 ', '。' | replace: '、 ', '、' %}
+            {% endif %}
+            <p>{{ description }}</p>
             <div class="activity-links">
               {% if item.work %}
                 <a href="{{ text.routes[item.work_page] | relative_url }}#{{ item.work }}">
