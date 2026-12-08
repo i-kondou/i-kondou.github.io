@@ -20,6 +20,8 @@
 
 ## 業績を追記するときの確認
 
+追記には [`templates/`](templates/README.md) のテンプレートと場合ごとの手順を使う。
+
 1. **書く前に同じ種別の掲載例を読む。** 論文・プレプリントは論文一覧、研究会・ポスターは発表一覧、勉強会の運営は活動一覧に載せる。日付、題目、著者順、発表者や運営者の役割は本人の説明または一次資料で確認する。
 2. **プレプリントの公開と査読状況を個別に確認する。** arXivの書誌を確認し、査読状況は本人の説明または明記された資料で確かめる。「査読なし」と確認できた場合は `review_status = {unreviewed}` と `reviewed = {false}`、状況が分からない場合は `review_status = {unspecified}` と記録して `reviewed` を省略する。後で状況が分かったら更新する。
 3. **査読中と確認できたら、Claude Code SZZと同じ表記を使う。** 実例は [書誌の `kondo2026rethinking`](_bibliography/papers.bib) と [活動の `rethinking-szz-preprint-2026`](_data/activities.yml)。

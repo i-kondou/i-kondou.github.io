@@ -1,0 +1,44 @@
+# プロフィール（_data/profile.yml）のテンプレート
+# 該当するリストに1件ずつ追加する。いずれも新しいものを上に書く。
+
+# --- 受賞（awards） -------------------------------------------------------
+# プロフィールページの「受賞」に出る。活動にも templates/activity.yml の「受賞」を追加する。
+awards:
+  - date: <MONTH YYYY> · <主催の略称> # 例: SEPTEMBER 2026 · IPSJ SIGSE
+    title: <賞名（日本語）>
+    title_en: <Award name>
+    organization: <主催（日本語）> # 任意
+    organization_en: <Organization> # 任意
+    paper: <対象論文の題名>
+    paper_en: <English title of the paper>
+    shared: true # 共同研究による受賞のとき。単独なら行ごと消す
+    url: <受賞を確認できるページ>
+
+# --- インターン（internships） --------------------------------------------
+# 活動ページの「インターン参加歴」に出る。担当案件や成果は、公開できると確認したものだけ書く。
+internships:
+  - organization: <会社名（略称を使わない）>
+    organization_en: <Company name, Inc.>
+    period: <YYYY.MM> — <YYYY.MM / 現在>
+    period_en: <Month YYYY> — <Month YYYY / Present>
+    role: <役割>
+    role_en: <Role>
+    description: <任意>
+    description_en: <Optional>
+    url: <会社のページ。任意>
+
+# --- 学歴（education） ------------------------------------------------------
+education:
+  - date: <YYYY.MM> — <YYYY.MM / 現在>
+    date_en: <Month YYYY> — <Month YYYY / Present>
+    institution: <大学・研究科>
+    institution_en: <University, Graduate School>
+    program: <専攻・課程>
+    program_en: <Program>
+
+# --- 研究分野（research） ---------------------------------------------------
+# ホームとプロフィールのキーワード。クリックすると関連する論文・発表へ移動する。
+research:
+  - label: <Keyword>
+    publication: <書誌キー>
+    page: presentations # 発表ページの項目を指すときだけ書く

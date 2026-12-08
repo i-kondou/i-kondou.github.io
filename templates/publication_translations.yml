@@ -1,0 +1,20 @@
+# 論文の英語表示（_data/publication_translations.yml）のテンプレート
+#
+# 英語ページだけで使う表示用の翻訳。書誌の原文（papers.bib）とコピー用BibTeXは変わらない。
+# 必要になるのは次の場合:
+# - 題名が日本語 → title と translated_title: true（英語ページで「サイト用の翻訳」と表示され、原題を展開できる）
+# - 掲載先が日本語 → venue
+# - 書誌に summary や award を書いた → summary / award（書かないと英語ページに日本語のまま出る）
+
+# 共著者の英語表記。日本語で書いた著者が初めて出てくるときに authors に追加する。
+authors:
+  <姓 名>: <Given Family>
+
+# papers の下に、書誌キーごとに追加する。不要な行は消す。
+papers:
+  <書誌キー>:
+    title: <English title>
+    translated_title: true
+    venue: <English venue name, e.g. IEICE Technical Report>
+    summary: <One-sentence English summary>
+    award: <Award name, Organization (Month YYYY)>

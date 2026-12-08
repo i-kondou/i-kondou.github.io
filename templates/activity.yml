@@ -1,0 +1,158 @@
+# 活動（_data/activities.yml）のテンプレート
+#
+# 使い方
+# 1. 下から種類に合うブロックを1つコピーし、_data/activities.yml の日付順（新しいものが上）の位置に貼る。
+# 2. <...> をすべて埋める。使わない任意項目（「任意」と書いた行）は消す。
+# 3. 書き終えたら templates/README.md の「最後に」の検査を実行する。
+#
+# 書き方の約束
+# - date: 日まで分かれば "YYYY.MM.DD"、月までなら "YYYY.MM"。必ず引用符で囲む。画面には年月だけが出る。
+# - id: 英小文字・数字・ハイフンのみ。日英共通のアンカーになるので、公開後は変えない（例: fose-poster-2026）。
+# - title / description は日本語、*_en は英語。日英で同じ事実を書く。
+# - description は改行してよい。日本語の「。」「、」の後に入る空白は表示時に取り除く。
+# - work: 対応する書誌キー（_bibliography/papers.bib）。work_page は論文なら publications、研究会・ポスターなら presentations。
+# - url: 事実を確認できる一次資料（会議プログラム、研究室の報告、arXivなど）。
+# - home: ホームの「最近の活動」用の短文。省略すると title / title_en を使う。
+#   ホームに出さない場合は home: false と書く。ホームには home: false 以外の先頭6件が出る。
+#   tag / url もホームだけ変えたいときは home.tag / home.tag_en / home.url で上書きできる。
+
+# --- プレプリント公開（査読中） -------------------------------------------
+# 書誌は templates/papers.bib の「プレプリント（査読中）」を使う。
+# 査読中でない場合は「Under review」「査読中」の語をすべて消す（bin/check_preprints.rb が照合する）。
+- id: <short-name>-preprint-<YYYY>
+  date: "<YYYY.MM>"
+  home:
+    title: <論文の通称>のプレプリントをarXivで公開しました（Under review）。
+    title_en: Our <short name> preprint is available on arXiv (under review).
+  tag: プレプリント
+  tag_en: Preprint
+  title: <論文の通称>のプレプリントをarXivで公開
+  title_en: <Short name> preprint available on arXiv
+  description: >-
+    論文「<Paper Title>」をarXivで公開しました。現在査読中（Under review）です。
+    <研究内容を1〜2文で>。
+  description_en: >-
+    Our paper “<Paper Title>” is available as an arXiv preprint and is currently under review.
+    <One or two sentences about the study.>
+  url: https://arxiv.org/abs/<arXiv ID>
+  work: <書誌キー>
+  work_page: publications
+
+# --- 論文採択（論文誌・国際会議） -----------------------------------------
+- id: <venue>-acceptance-<YYYY>
+  date: "<YYYY.MM.DD>"
+  # 任意: 採択通知日が不明で、公開日や会議月を date に使う場合に付ける
+  date_note: <オンライン公開月 / 会議開催月>
+  date_note_en: <Online publication / Conference month>
+  home:
+    title: 論文「<Paper Title>」が<会議・論文誌の略称>に採択されました。
+    title_en: Our paper “<Paper Title>” was accepted to <Venue>.
+  tag: 論文採択
+  tag_en: Paper accepted
+  title: <論文の通称>の論文が<略称>に採択
+  title_en: <Short name> accepted to <Venue>
+  description: >-
+    論文「<Paper Title>」が、<会議・論文誌の正式名称>（<略称>）に採択されました。
+    <研究内容を1文で>。
+  description_en: >-
+    Our paper “<Paper Title>” was accepted to <Full venue name> (<Abbreviation>).
+    <One sentence about the study.>
+  url: <採択を確認できるページ>
+  work: <書誌キー>
+  work_page: publications
+
+# --- 研究会発表（国内研究会） ---------------------------------------------
+- id: <sigss|sigse>-<short-name>-<YYYY>
+  date: "<YYYY.MM>"
+  home:
+    title: <題目>を発表しました。
+    title_en: I presented <a short description of the study>.
+    tag: 発表 # 任意: ホームだけ短いタグにする
+    tag_en: Talk
+  tag: 研究会発表
+  tag_en: Talk
+  title: <開催地>の<研究会の略称>にて研究発表
+  title_en: Research presentation at <研究会の略称> in <City>
+  description: >-
+    <都道府県・市>で開催された<研究会の正式名称>（<略称>）にて、
+    「<題目>」を発表しました。
+    <研究内容を1文で>。
+  description_en: >-
+    I presented “<English title>” at the <略称> meeting in <City, Prefecture>.
+    <One sentence about the study.>
+  url: <研究室の報告や研究会プログラム>
+  work: <書誌キー>
+  work_page: presentations
+
+# --- ポスター発表 --------------------------------------------------------
+- id: <venue>-poster-<YYYY>
+  date: "<YYYY.MM.DD>"
+  tag: ポスター発表
+  tag_en: Poster
+  title: <会議の略称>で<テーマ>についてポスター発表しました。
+  title_en: I presented a poster on <topic> at <Venue>.
+  description: >-
+    <開催地>で開催された<会議の正式名称>（<略称>）で、「<題目>」を発表しました。
+  description_en: >-
+    I presented “<English title>” at the <Venue> poster session in <City>, Japan.
+  url: <会議プログラムなど>
+  work: <書誌キー>
+  work_page: presentations
+
+# --- 受賞 ---------------------------------------------------------------
+# あわせて templates/profile.yml の「受賞」を _data/profile.yml に追加する。
+# 論文に紐づく賞は、書誌の award（と publication_translations.yml の award）にも書く。
+- id: <organization>-award-<YYYY>
+  date: "<YYYY.MM>"
+  home:
+    title: <論文の通称>の論文が<組織名>の<賞名>を受賞しました。
+    title_en: Our <short name> paper received the <Award name> from <Organization>.
+  tag: 受賞
+  tag_en: Award
+  title: <論文の通称>の論文が<賞名>を受賞
+  title_en: <Award name> for <short name>
+  description: >-
+    論文「<Paper Title>」が、<組織名>の<賞名>を受賞しました。
+    <共著者名>氏との共同研究による受賞です。
+  description_en: >-
+    Our paper “<Paper Title>” received the <Award name> from <Organization>.
+    The award is shared with <co-authors>.
+  url: <受賞を確認できるページ>
+  work: <書誌キー>
+  work_page: <publications|presentations>
+
+# --- プレスリリース --------------------------------------------------------
+- id: <short-name>-press-<YYYY>
+  date: "<YYYY.MM.DD>"
+  home:
+    title: <論文の通称>に関する研究成果のプレスリリースが公開されました。
+    title_en: A press release about our <short name> research was published.
+    tag: 研究成果 # 任意
+    tag_en: Research
+  tag: プレスリリース
+  tag_en: Press release
+  title: <論文の通称>の研究成果をプレスリリースで紹介
+  title_en: Press release on the <short name> research
+  description: >-
+    <機関名>から、<論文の通称>の研究成果に関するプレスリリースが公開されました。
+    <紹介内容を1文で>。
+  description_en: >-
+    <Institution> published a press release about our <short name> research.
+    <One sentence about what it introduces.>
+  url: <プレスリリースのURL>
+  work: <書誌キー>
+  work_page: publications
+
+# --- 勉強会の運営・その他 --------------------------------------------------
+# 業績に紐づかない活動は work / work_page を書かない。
+- id: <event>-<role>-<YYYY>
+  date: "<YYYY.MM.DD>"
+  tag: <勉強会運営 / 招待講演 / 査読 など>
+  tag_en: <Workshop organization / Invited talk / Reviewing>
+  title: <イベント名>で<役割>を務めました。
+  title_en: I served as <role> at <event>.
+  description: >-
+    <内容を1〜2文で>。
+  description_en: >-
+    <One or two sentences.>
+  url: <イベントのページ>

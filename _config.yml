@@ -181,6 +181,7 @@ exclude:
   - ANALYTICS.md
   - SEO.md
   - docs/
+  - templates/
   - _posts/
   - _books/
   - _news/

@@ -1,0 +1,102 @@
+% 書誌（_bibliography/papers.bib）のテンプレート
+%
+% 使い方: 種類に合うエントリを1つコピーし、_bibliography/papers.bib のキーのアルファベット順の位置に貼る。
+%         <...> をすべて埋め、使わない任意項目の行は消す。
+%
+% 書き方の約束
+% - キー: 第一著者の姓（ローマ字・小文字）+ 年 + 内容を表す1語。例: kondo2026mvszz, higo2026szzbench
+% - author: 英語は「Inase Kondo」、日本語は「近藤 偉成」（姓と名の間に半角空白）。全員を論文どおりの順で書く。
+% - abbr: 「略称 年」。一覧のタグに略称と年が出る（例: TSE 2026, MSR 2026, SIGSS 2026, arXiv 2026）。
+% - month: jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec
+% - 掲載ページは category と reviewed で決まる。
+%     論文ページ: reviewed = {true}、または category = {プレプリント}
+%     発表ページ: category = {国内研究会} または {ポスター}
+% - リンク: doi があればタイトルはDOIへ、なければ html（なければ url）へ。arxiv を書くとarXivボタンが出る。
+% - selected = {true} を書くとホームの「主な論文」に出る。
+% - summary（日本語の要約）や award（受賞）を書いたら、英語版を templates/publication_translations.yml に用意する。
+% - category, reviewed, review_status, abbr, summary, award, arxiv, html などは、閲覧者がコピーするBibTeXには出ない。
+
+% --- プレプリント（査読中） -----------------------------------------------
+% 査読なしと確認できた場合: note を消し、review_status = {unreviewed}、reviewed = {false}
+% 状況が分からない場合:     note を消し、review_status = {unspecified}、reviewed の行を消す
+@misc{<key>,
+  author = {<First Last> and Inase Kondo and <First Last>},
+  title = {<Title>},
+  howpublished = {arXiv:<arXiv ID>},
+  year = {<YYYY>},
+  month = {<mon>},
+  note = {Under review},
+  abbr = {arXiv <YYYY>},
+  category = {プレプリント},
+  reviewed = {false},
+  review_status = {under-review},
+  arxiv = {<arXiv ID>},
+  url = {https://arxiv.org/abs/<arXiv ID>}
+}
+
+% --- 論文誌（学術論文） -----------------------------------------------------
+@article{<key>,
+  author = {Inase Kondo and <First Last> and <First Last>},
+  title = {<Title>},
+  journal = {<IEEE Transactions on Software Engineering>},
+  volume = {<volume>},
+  number = {<number>},
+  pages = {<first>--<last>},
+  year = {<YYYY>},
+  month = {<mon>},
+  doi = {<10.xxxx/xxxxx>},
+  abbr = {<TSE> <YYYY>},
+  category = {学術論文},
+  reviewed = {true},
+  summary = {<日本語で1文の要約。任意>},
+  html = {<研究室の書誌ページなど。任意>}
+}
+
+% --- 国際会議 --------------------------------------------------------------
+@inproceedings{<key>,
+  author = {<First Last> and Inase Kondo and <First Last>},
+  title = {<Title>},
+  booktitle = {Proceedings of the <nth> International Conference on <Name> (<Abbr>)},
+  pages = {<first>--<last>},
+  year = {<YYYY>},
+  month = {<mon>},
+  doi = {<10.xxxx/xxxxx>},
+  abbr = {<Abbr> <YYYY>},
+  category = {国際会議},
+  reviewed = {true},
+  award = {<賞名。任意>},
+  summary = {<日本語で1文の要約。任意>},
+  arxiv = {<arXiv ID。任意>},
+  html = {<会議のページ。任意>}
+}
+
+% --- 国内研究会（信学技報など） ----------------------------------------------
+% 日本語の題名には templates/publication_translations.yml で英語題名を用意する。
+@inproceedings{<key>,
+  author = {近藤 偉成 and <姓 名> and <姓 名>},
+  title = {<日本語の題目>},
+  booktitle = {信学技報},
+  volume = {<巻>},
+  number = {<号>},
+  series = {<SS20xx-nn>},
+  pages = {<first>--<last>},
+  year = {<YYYY>},
+  month = {<mon>},
+  abbr = {<SIGSS> <YYYY>},
+  category = {国内研究会},
+  reviewed = {false},
+  html = {<研究室の書誌ページなど>}
+}
+
+% --- ポスター ---------------------------------------------------------------
+% reviewed を書かないと、タグには「ポスター」と表示される。
+@misc{<key>,
+  author = {近藤 偉成 and <姓 名> and <姓 名>},
+  title = {<題目>},
+  howpublished = {<会議の正式名称>（<略称>）},
+  year = {<YYYY>},
+  month = {<mon>},
+  abbr = {<略称> <YYYY>},
+  category = {ポスター},
+  html = {<プログラムなど>}
+}
