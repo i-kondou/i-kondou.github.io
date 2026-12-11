@@ -2,6 +2,26 @@
 # Optional home fields override the short copy/link; home: false hides an item on home.
 # date_note identifies dates that refer to publication/conference timing,
 # rather than an unverified acceptance notification date.
+- id: icse-jf-acceptance-2026
+  date: "2026.12.11"
+  home:
+    title: MV-SZZの論文がICSE 2027のJournal-First Trackに採択されました。
+    title_en: Our MV-SZZ paper was accepted to the ICSE 2027 Journal-First Track.
+  tag: 論文採択
+  tag_en: Paper accepted
+  title: MV-SZZの論文がICSE 2027のJournal-First Trackに採択
+  title_en: MV-SZZ accepted to the ICSE 2027 Journal-First Track
+  description: >-
+    TSEに掲載された論文「MV-SZZ: An Empirical Study of a Majority Voting-Based SZZ Method」が、
+    IEEE/ACM International Conference on Software Engineering（ICSE 2027）のJournal-First Trackに採択されました。
+    ICSE 2027は2027年4月25日から5月1日まで、アイルランドのダブリンで開催されます。
+  description_en: >-
+    Our TSE paper “MV-SZZ: An Empirical Study of a Majority Voting-Based SZZ Method” was accepted to the Journal-First Track of the IEEE/ACM International Conference on Software Engineering (ICSE 2027).
+    ICSE 2027 will be held in Dublin, Ireland, from April 25 to May 1, 2027.
+  url: https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers
+  work: kondo2026mvszz
+  work_page: publications
+
 - id: szzbench-preprint-2026
   date: "2026.11"
   home:

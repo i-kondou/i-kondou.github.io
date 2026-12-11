@@ -136,6 +136,7 @@ docker compose run --rm --no-deps --entrypoint sh jekyll -c 'bundle exec jekyll 
 - SES 2026の開催地は[会議公式サイト](https://ses.sigse.jp/2026/)と[情報処理学会の開催案内](https://www.ipsj.or.jp/kenkyukai/event/s-ses2026.html)で確認した。活動の日英版に慶應義塾大学日吉キャンパス（神奈川県横浜市）を追記した。
 - TSEの採択は[研究室の採録報告](https://sel.ist.osaka-u.ac.jp/topics/TSE_i-kondou/index.html.ja)で確認。採択通知日は未確認のため、日付は[大阪大学のプレスリリース](https://resou.osaka-u.ac.jp/ja/research/2026/20260508_2)で明記された2026-05-01（日本時間）を保持し、画面には「2026.05・オンライン公開月」と表示する。研究室DBの日付2026-04-28をオンライン公開日と扱っていた以前の解釈を訂正した。6月の巻号への掲載と区別する。
 - MSR 2026の採択は[会議公式のMining Challengeプログラム](https://2026.msrconf.org/details/msr-2026-mining-challenge/15/Why-Are-Agentic-Pull-Requests-Merged-or-Rejected-An-Empirical-Study)で確認。採択通知日は未確認のため「2026.04・会議開催月」と表示する。共著者本人が登壇したとは推測しない。
+- ICSE 2027 Journal-First Trackへの採択は、2026-12-11に本人が受け取った採択通知で確認した。採択論文の一覧は未公開のため、出典リンクは[会議公式のトラックページ](https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers)とする。同ページで、採択通知日（2026-12-11）・会期（2027-04-25〜05-01）・開催地（アイルランド・ダブリン）を確認した。口頭発表かポスターかは2027年1月以降に決まるため記載しない。採択論文の一覧が公開されたら、出典リンクを差し替える。
 - プレスリリースは[大阪大学の2026-05-08の発表](https://resou.osaka-u.ac.jp/ja/research/2026/20260508_2)と[九州大学の発表](https://www.kyushu-u.ac.jp/ja/researches/view/1436)を参照する。
 - [2026年7月の研究室報告](https://sel.ist.osaka-u.ac.jp/topics/SIGSS202607/index.html.ja)とリンク先の公式プログラムから、札幌でのSIGSS・SIGSEなどの合同研究会と本人の発表を確認した。
 - [2026年3月の研究室報告](https://sel.ist.osaka-u.ac.jp/topics/SIGSS202603/index.html.ja)と[書誌情報](https://sel.ist.osaka-u.ac.jp/lab-db/betuzuri/contents.ja/1329.html)から、対馬でのSIGSSと本人の発表を確認した。
