@@ -166,4 +166,6 @@ docker compose run --rm --no-deps --entrypoint sh jekyll -c 'bundle exec jekyll 
 
 ## 外部プロフィールのアイコン
 
+Google ScholarのURLは2026-12-11に本人から受け取った（`_data/profile.yml` の `google_scholar_url`）。表示言語を閲覧者に任せるため `hl` は付けない。空にするとボタンは表示されない。
+
 researchmapのアイコンは公式サイトのfavicon（https://researchmap.jp/favicon.ico?1684478673、実体はGIF）をローカル保存。GitHub・LinkedIn・ORCIDはテーマ同梱のScholar Iconsを利用。リンクの文字ラベルを残し、装飾アイコンは読み上げ対象から除外している。
