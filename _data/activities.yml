@@ -14,10 +14,10 @@
   description: >-
     TSEに掲載された論文「MV-SZZ: An Empirical Study of a Majority Voting-Based SZZ Method」が、
     IEEE/ACM International Conference on Software Engineering（ICSE 2027）のJournal-First Trackに採択されました。
-    ICSE 2027は2027年4月25日から5月1日まで、アイルランドのダブリンで開催されます。
+    ICSE 2027は2027年4月25日から5月1日まで、アイルランドのダブリンで開催されます。ダブリンでお会いしましょう。
   description_en: >-
     Our TSE paper “MV-SZZ: An Empirical Study of a Majority Voting-Based SZZ Method” was accepted to the Journal-First Track of the IEEE/ACM International Conference on Software Engineering (ICSE 2027).
-    ICSE 2027 will be held in Dublin, Ireland, from April 25 to May 1, 2027.
+    ICSE 2027 will be held in Dublin, Ireland, from April 25 to May 1, 2027. See you in Dublin!
   url: https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers
   work: kondo2026mvszz
   work_page: publications
