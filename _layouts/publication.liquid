@@ -78,6 +78,9 @@
   {% if entry.summary %}
     <p class="publication-summary">{{ translated.summary | default: entry.summary }}</p>
   {% endif %}
+  {% if entry.award or entry.journal_first %}
+    <div class="publication-notes">
+  {% endif %}
   {% if entry.award %}
     <p class="award-note">
       <svg
@@ -98,6 +101,14 @@
       </svg>
       {{- translated.award | default: entry.award -}}
     </p>
+  {% endif %}
+  {% if entry.journal_first %}
+    <p class="journal-first-note">
+      {{- publication_text.journal_first | replace: '%venue%', entry.journal_first | escape -}}
+    </p>
+  {% endif %}
+  {% if entry.award or entry.journal_first %}
+    </div>
   {% endif %}
   <div class="publication-links">
     {% if entry.doi -%}

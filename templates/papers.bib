@@ -14,7 +14,8 @@
 % - リンク: doi があればタイトルはDOIへ、なければ html（なければ url）へ。arxiv を書くとarXivボタンが出る。
 % - selected = {true} を書くとホームの「主な論文」に出る。
 % - summary（日本語の要約）や award（受賞）を書いたら、英語版を templates/publication_translations.yml に用意する。
-% - category, reviewed, review_status, abbr, summary, award, arxiv, html などは、閲覧者がコピーするBibTeXには出ない。
+% - journal_first = {ICSE 2027} のように書くと、論文カードに「ICSE 2027 Journal-First Trackに採択」（英語は “Accepted to the ICSE 2027 Journal-First Track”）が出る。翻訳は不要。
+% - category, reviewed, review_status, abbr, summary, award, journal_first, arxiv, html などは、閲覧者がコピーするBibTeXには出ない。
 
 % --- プレプリント（査読中） -----------------------------------------------
 % 査読なしと確認できた場合: note を消し、review_status = {unreviewed}、reviewed = {false}
@@ -48,6 +49,7 @@
   abbr = {<TSE> <YYYY>},
   category = {学術論文},
   reviewed = {true},
+  journal_first = {<ICSE YYYY など。Journal-Firstで採択されたときだけ>},
   summary = {<日本語で1文の要約。任意>},
   html = {<研究室の書誌ページなど。任意>}
 }

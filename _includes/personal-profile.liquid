@@ -50,7 +50,7 @@
   <div class="award-list">
     {% for item in site.data.profile.awards %}
       <article>
-        <p class="eyebrow">{{ item.date }}</p>
+        <p class="eyebrow">{{ item[date_field] | default: item.date }}</p>
         <h3>{{ item[title_field] }}</h3>
         <p>
           {% if item[organization_field] -%}

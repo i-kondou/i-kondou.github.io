@@ -358,6 +358,7 @@ filtered_bibtex_keywords:
     hal,
     html,
     inspirehep_id,
+    journal_first,
     pdf,
     pmid,
     poster,

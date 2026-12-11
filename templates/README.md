@@ -26,6 +26,11 @@
 3. `activity.yml` の「論文採択」を追加する。採択通知日が分からなければ、公開日や会議月を使い `date_note` を付ける。
 4. 書誌に `summary` や `award` を書いたら、`publication_translations.yml` に英語版を追加する。
 
+### 論文誌の論文が国際会議のJournal-First Trackに採択された
+
+1. 書誌の該当論文に `journal_first = {<会議の略称 年>}` を足す（例: `journal_first = {ICSE 2027}`）。論文カードに日英の表示が出る。
+2. `activity.yml` の「論文採択」を追加する。`work` は論文誌版の書誌キーにする。
+
 ### 研究会・ポスターで発表した
 
 1. `papers.bib` に「国内研究会」または「ポスター」を追加する。

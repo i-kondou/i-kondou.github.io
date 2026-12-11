@@ -640,11 +640,18 @@ nav a[aria-current="page"] {
   font-size: var(--fs-md);
   line-height: 1.8;
 }
-.award-note {
+.publication-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.award-note,
+.journal-first-note {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 12px;
+  margin: 0;
   padding: 2px 11px 2px 9px;
   border-radius: var(--radius-pill);
   background: var(--award-bg);
@@ -652,6 +659,11 @@ nav a[aria-current="page"] {
   font-size: var(--fs-xs);
   font-weight: 500;
   line-height: 1.7;
+}
+.journal-first-note {
+  padding-left: 11px;
+  background: var(--reviewed-bg);
+  color: var(--reviewed-ink);
 }
 .award-icon {
   flex: 0 0 14px;

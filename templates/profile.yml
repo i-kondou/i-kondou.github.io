@@ -4,7 +4,8 @@
 # --- 受賞（awards） -------------------------------------------------------
 # プロフィールページの「受賞」に出る。活動にも templates/activity.yml の「受賞」を追加する。
 awards:
-  - date: <MONTH YYYY> · <主催の略称> # 例: SEPTEMBER 2026 · IPSJ SIGSE
+  - date: <YYYY.MM> · <主催の略称> # 例: 2026.09 · IPSJ SIGSE
+    date_en: <Month YYYY> · <主催の略称> # 例: September 2026 · IPSJ SIGSE
     title: <賞名（日本語）>
     title_en: <Award name>
     organization: <主催（日本語）> # 任意

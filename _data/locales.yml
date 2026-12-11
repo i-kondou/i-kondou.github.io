@@ -65,6 +65,7 @@ ja:
   under_review: Under review
   not_peer_reviewed: 査読なし
   review_unspecified: 査読区分未記載
+  journal_first: "%venue% Journal-First Trackに採択"
   publication_list: 論文一覧
   presentation_list: 発表一覧
   publication_note: 各論文の書誌情報・DOIは項目内のリンクから確認できます。
@@ -142,6 +143,7 @@ en:
   under_review: Under review
   not_peer_reviewed: Not peer-reviewed
   review_unspecified: Review status unspecified
+  journal_first: "Accepted to the %venue% Journal-First Track"
   publication_list: Publication list
   presentation_list: Presentation list
   publication_note: Each paper links to its publication or bibliographic record.
