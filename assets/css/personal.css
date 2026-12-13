@@ -837,7 +837,8 @@ nav a[aria-current="page"] {
   gap: 10px;
   font-size: var(--fs-md);
 }
-.profile-links a {
+.profile-links a,
+.email-address {
   overflow-wrap: anywhere;
 }
 

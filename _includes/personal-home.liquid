@@ -50,10 +50,10 @@
 <section id="contact" class="contact-section" aria-labelledby="contact-title">
   <h2 id="contact-title">{{ text.contact }}</h2>
   <p>{{ text.contact_intro }}</p>
-  <a class="contact-email social-link" href="mailto:{{ site.data.profile.email }}">
+  <span class="contact-email social-link">
     {%- include social-icon.liquid name='email' -%}
     {{- site.data.profile.email -}}
-  </a>
+  </span>
   <div class="contact-links">
     {% include personal-socials.liquid %}
     <a href="{{ text.routes.cv | relative_url }}">{{ text.nav.cv }}</a>

@@ -6,7 +6,8 @@ linkedin_url: https://www.linkedin.com/in/inase-kondo-4b9a6439a/
 github_url: https://github.com/i-kondou
 google_scholar_url: https://scholar.google.com/citations?user=ILR5EX8AAAAJ
 researchmap_url: https://researchmap.jp/i-kondo
-email: i-kondou@ist.osaka-u.ac.jp
+# Shown as plain text without "@" to reduce address harvesting; no mailto link.
+email: i-kondou [at] ist.osaka-u.ac.jp
 orcid: 0009-0003-2907-9592
 updated: "2026-09-14"
 research:

@@ -71,10 +71,10 @@
 <section class="profile-section">
   <h2>{{ text.links }}</h2>
   <div class="profile-links">
-    <a href="mailto:{{ site.data.profile.email }}" class="social-link">
+    <span class="email-address social-link">
       {%- include social-icon.liquid name='email' -%}
       {{- site.data.profile.email -}}
-    </a>
+    </span>
     {% include personal-socials.liquid %}
     <a href="{{ site.data.profile.lab_url }}">{{ text.lab_short }}</a>
   </div>

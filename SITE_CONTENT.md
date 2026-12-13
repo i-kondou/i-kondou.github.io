@@ -64,7 +64,7 @@ docker compose run --rm --no-deps --entrypoint sh jekyll -c 'bundle exec jekyll 
 本人ページ: https://researchmap.jp/i-kondo 。サイト内の研究者検索で氏名・所属が一致する1件を特定し、2026-09-14にブラウザで確認した。
 
 - 学歴: 2025年4月〜現在、大阪大学大学院情報科学研究科。2021年4月〜2025年3月、大阪大学基礎工学部情報科学科。
-- 公開連絡先: `i-kondou@ist.osaka-u.ac.jp`。画面上の@を目視確認。
+- 公開連絡先: researchmapの表示を目視確認。サイトでは2026-12-14の本人の希望で、@を使わず `i-kondou [at] ist.osaka-u.ac.jp` と文字だけで表示し、`mailto:` リンクも付けない。
 - ORCID: `0009-0003-2907-9592`。
 - [2026年9月の卓越研究賞](https://researchmap.jp/i-kondo/awards/54939912)。共同著者5名が記載されている。
 - [2025年1月の研究会発表](https://researchmap.jp/i-kondo/misc/53655585)。124(326), pp. 104–109。
