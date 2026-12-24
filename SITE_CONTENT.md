@@ -138,6 +138,7 @@ docker compose run --rm --no-deps --entrypoint sh jekyll -c 'bundle exec jekyll 
 - MSR 2026の採択は[会議公式のMining Challengeプログラム](https://2026.msrconf.org/details/msr-2026-mining-challenge/15/Why-Are-Agentic-Pull-Requests-Merged-or-Rejected-An-Empirical-Study)で確認。採択通知日は未確認のため「2026.04・会議開催月」と表示する。共著者本人が登壇したとは推測しない。
 - ICSE 2027 Journal-First Trackへの採択は、2026-12-11に本人が受け取った採択通知で確認した。採択論文の一覧は未公開のため、出典リンクは[会議公式のトラックページ](https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers)とする。同ページで、採択通知日（2026-12-11）・会期（2027-04-25〜05-01）・開催地（アイルランド・ダブリン）を確認した。口頭発表かポスターかは2027年1月以降に決まるため記載しない。採択論文の一覧が公開されたら、出典リンクを差し替える。
 - プレスリリースは[大阪大学の2026-05-08の発表](https://resou.osaka-u.ac.jp/ja/research/2026/20260508_2)と[九州大学の発表](https://www.kyushu-u.ac.jp/ja/researches/view/1436)を参照する。
+- 2026年12月10日のSIGSS（高知）での末吉温氏の発表は、[電子情報通信学会の書誌](https://ken.ieice.org/ken/paper/20261210I2aq/)で題目・英題・著者順・巻号・発表者を確認した。[研究室の書誌](https://sel.ist.osaka-u.ac.jp/lab-db/betuzuri/contents.ja/1353.html)は題目の「リポジトリの外にあるファジング：」を欠くため、学会の表記を使う。英題は学会の書誌に載る公式のもの。
 - [2026年7月の研究室報告](https://sel.ist.osaka-u.ac.jp/topics/SIGSS202607/index.html.ja)とリンク先の公式プログラムから、札幌でのSIGSS・SIGSEなどの合同研究会と本人の発表を確認した。
 - [2026年3月の研究室報告](https://sel.ist.osaka-u.ac.jp/topics/SIGSS202603/index.html.ja)と[書誌情報](https://sel.ist.osaka-u.ac.jp/lab-db/betuzuri/contents.ja/1329.html)から、対馬でのSIGSSと本人の発表を確認した。
 - [2025年1月の研究室報告](https://sel.ist.osaka-u.ac.jp/topics/SIGSS202501/index.html.ja)から、鹿児島でのSIGSSと本人の発表を確認した。

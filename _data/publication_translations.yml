@@ -5,6 +5,7 @@ authors:
   亀井 靖高: Yasutaka Kamei
   肥後 芳樹: Yoshiki Higo
   オリビエ ヌリ: Olivier Nourry
+  末吉 温: Haru Sueyoshi
 papers:
   kondo2025context:
     title: A Context-Aware Development History for Improving Bug-Inducing Commit Identification with SZZ
@@ -29,3 +30,6 @@ papers:
     award: Outstanding Research Award, IPSJ SIGSE (September 2026)
   peralta2026agentic:
     summary: A collaborative study of why AI agents' pull requests are merged or rejected, examining review interactions and the reasons behind these decisions.
+  sueyoshi2026fuzzing:
+    title: "When Fuzzing Lives Outside the Repository: An Empirical Study of Fuzzing Visibility, Ownership, and Maintenance in OSS-Fuzz Projects"
+    venue: IEICE Technical Report

@@ -22,6 +22,24 @@
   work: kondo2026mvszz
   work_page: publications
 
+- id: sigss-fuzzing-2026
+  date: "2026.12.10"
+  home: false
+  tag: 研究会発表
+  tag_en: Talk
+  title: OSS-Fuzzに関する共同研究を高知のソフトウェアサイエンス研究会で発表
+  title_en: Collaborative study of OSS-Fuzz presented at SIGSS in Kochi
+  description: >-
+    高知県高知市で開催されたソフトウェアサイエンス研究会（SIGSS）にて、共著者の末吉温氏が
+    「リポジトリの外にあるファジング：OSS-Fuzz プロジェクトにおけるファジングの可視性と管理主体に関する実証的研究」を発表しました。
+    OSS-Fuzzに登録されたプロジェクトを対象に、ファジング情報の可視性と、ファジング環境の構築・変更に関与する主体を調べた共同研究です。
+  description_en: >-
+    My co-author Haru Sueyoshi presented “When Fuzzing Lives Outside the Repository: An Empirical Study of Fuzzing Visibility, Ownership, and Maintenance in OSS-Fuzz Projects” at the SIGSS meeting in Kochi, Japan.
+    The study examines how visible fuzzing information is in projects registered with OSS-Fuzz and who sets up and changes their fuzzing environments.
+  url: https://ken.ieice.org/ken/paper/20261210I2aq/
+  work: sueyoshi2026fuzzing
+  work_page: presentations
+
 - id: szzbench-preprint-2026
   date: "2026.11"
   home:
